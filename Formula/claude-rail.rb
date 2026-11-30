@@ -12,8 +12,8 @@ class ClaudeRail < Formula
   homepage "https://github.com/dhamija/claude-rail"
   # The release tarball is public (the code repo is private: HEAD over SSH works for anyone with
   # access). scripts/release.sh rewrites url and sha256; the version is read from the url.
-  url "https://github.com/dhamija/claude-rail-releases/releases/download/v0.1.252/claude-rail-0.1.252.tar.gz"
-  sha256 "edf87d642793d5b9b30cee1e4e5c400c9e142e70c1e2f8f3786bb32d2051d7c5"
+  url "https://github.com/dhamija/claude-rail-releases/releases/download/v0.1.253/claude-rail-0.1.253.tar.gz"
+  sha256 "e3816fa6eb5186ff90b7eef400cd1ae8d873cdd0f5b20a492c1abd658b3a17d8"
   license "MIT"
   head "git@github.com:dhamija/claude-rail.git", using: :git, branch: "main"
 
